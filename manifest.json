@@ -277,6 +277,30 @@
               "bytes": 19270
             }
           }
+        },
+        {
+          "version": "2026-12-07",
+          "retrieved_at": "2026-12-07T17:03:53+00:00",
+          "files": {
+            "v1.json": {
+              "path": "specs/epo/2026-12-07/v1.json",
+              "url": "https://api.apps.epo.org/documentation/api-docs/v1",
+              "sha256": "389a1597404e95c291b578861118ad0bc6aa729f7725ff9bc9f580f2ad1384ed",
+              "bytes": 52147
+            },
+            "latest.json": {
+              "path": "specs/epo/2026-12-07/latest.json",
+              "url": "https://api.apps.epo.org/documentation/api-docs/latest",
+              "sha256": "31998fd6a5b084cc45b6d720eb0c8ad0ef045e9d7f7970763235eeeb7d4fc667",
+              "bytes": 52219
+            },
+            "olf20.json": {
+              "path": "specs/epo/2026-12-07/olf20.json",
+              "url": "https://api.apps.epo.org/documentation/api-docs/latest-olf20-prod",
+              "sha256": "86d048294c776c118e8ddbb81eea95b25c2efd3ce69cabbe3cb1ca6306a782a3",
+              "bytes": 19270
+            }
+          }
         }
       ]
     }
